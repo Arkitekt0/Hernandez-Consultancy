@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================================================
+       HERNANDEZ CONSULTANCY: MASTER LANDING PAGE (index.html)
+       Standards: WHATWG HTML5, External W3C CSS3, 100% Royalty-Free Code
+       Compatibility: Adobe Dreamweaver 2027 Live View and GitHub Pages
+
+       DEVELOPER INSTRUCTIONS:
+       1. Keep all asset paths relative (for example, assets/css/styles.css) so
+          the site renders identically on local disk, in Dreamweaver Live View,
+          and on GitHub Pages.
+       2. Do not add inline style tags, inline style attributes, or script tags.
+          They are intentionally blocked by the Content Security Policy below.
+       3. Store only royalty-free local media inside assets/img/ so every asset
+          stays compliant with the self-only Content Security Policy.
+       4. The hero background PNG is saved at
+          assets/img/bg-consultancy-creative.png. Export your custom Adobe
+          Illustrator logo to assets/img/logo-consultancy.svg to replace the
+          placeholder mark automatically.
+       5. Load vector logos using img elements only (never object or iframe
+          elements) so browsers disable embedded scripting inside SVG files.
+       6. Keep rel="noopener noreferrer" on every external link that opens in a
+          new tab (target="_blank") to prevent reverse tabnabbing.
+       7. Before publishing, use Find and Replace (Ctrl + H) to update
+          consulting@example.com with your dedicated consultancy email address.
+       ========================================================================= -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hernandez Consultancy: Creative consultant helping businesses, nonprofits, and creators strengthen their digital presence through content strategy, web development, storytelling, and media production. Founder of Arkitekt Creations.">
+
+  <!-- SECURITY HEADERS (Static-Host and GitHub Pages Compatible)
+       - default-src 'none': Deny-by-default baseline for all resource types.
+       - style-src 'self', img-src 'self', font-src 'self': Allow local assets only,
+         including assets/img/bg-consultancy-creative.png and logo-consultancy.svg.
+       - base-uri 'self': Prevents base tag URL hijacking.
+       - form-action 'self': Restricts future form targets unless explicitly added.
+       - upgrade-insecure-requests: Upgrades accidental HTTP requests to HTTPS.
+       Note: Per W3C CSP Level 3, frame-ancestors is ignored inside meta tags.
+       If you place Cloudflare or a reverse proxy in front of GitHub Pages, set
+       frame-ancestors 'none' and X-Content-Type-Options: nosniff at the server
+       or CDN response-header layer. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Hernandez Consultancy | Creative Strategy, Storytelling &amp; Digital Craft</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Accessibility: Allows keyboard and screen-reader users to skip navigation -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================================
+       MASTHEAD
+       Asset Slot: Overwrite assets/img/logo-consultancy.svg with your custom
+       Adobe Illustrator export (recommended size 220x48 or matching aspect).
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container masthead-inner">
+      <a class="brand-lockup" href="#top" aria-label="Hernandez Consultancy Home">
+        <img
+          class="brand-logo"
+          src="assets/img/logo-consultancy.svg"
+          alt="Hernandez Consultancy logo"
+          width="220"
+          height="48"
+          decoding="async"
+        >
+        <span class="brand-meta">
+          <span class="brand-name">Hernandez Consultancy</span>
+          <span class="brand-tagline">Creative Strategy &middot; Storytelling &middot; Digital Craft</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#who-we-serve">Who We Serve</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#firewall">Editorial Firewall</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =======================================================================
+         ORIENTATION HERO
+         Uses local royalty-free PNG (assets/img/bg-consultancy-creative.png)
+         behind a readability gradient veil in assets/css/styles.css.
+         ======================================================================= -->
+    <section class="hero-band" id="top" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-content">
+          <p class="eyebrow">Ronald Hernandez Jr. &middot; B.A. in Creative Writing &middot; Founder of Arkitekt Creations</p>
+          <h1 id="hero-heading">Story-Driven Strategy &amp; Digital Craft for Purpose-Led Brands</h1>
+          <p class="hero-lead">
+            Creative consultant helping businesses, nonprofits, and creators strengthen their digital presence through content strategy, web development, storytelling, and media production. Founder of Arkitekt Creations.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Start a Consultation</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+
+          <ul class="credential-strip" aria-label="Core disciplines">
+            <li>Content Strategy</li>
+            <li>Web Development</li>
+            <li>Storytelling</li>
+            <li>Media Production</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CORE SERVICES (FOUR-CARD 2x2 RESPONSIVE GRID)
+         ======================================================================= -->
+    <section class="services-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Practice Areas</p>
+          <h2 id="services-heading">Where Literary Craft Meets Modern Digital Execution</h2>
+          <p>
+            Grounded in a Bachelor&rsquo;s degree in Creative Writing and hands-on technical execution, every engagement blends narrative clarity with clean, maintainable digital infrastructure.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-tag">01 / Strategy</span>
+            <h3>Content Strategy</h3>
+            <p>
+              Build a cohesive voice and sustainable publishing plan that turns scattered posts into a clear, recognizable digital presence.
+            </p>
+            <ul class="service-list">
+              <li>Editorial calendars &amp; multi-channel content architecture</li>
+              <li>Brand voice, tone guidelines &amp; audience positioning</li>
+              <li>Message clarity audits for campaigns &amp; launches</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-tag">02 / Engineering</span>
+            <h3>Web Development</h3>
+            <p>
+              Clean, standards-compliant HTML5 and CSS3 websites engineered for speed, accessibility, security, and straightforward long-term ownership.
+            </p>
+            <ul class="service-list">
+              <li>Responsive desktop, tablet &amp; mobile layouts</li>
+              <li>Fast, low-bloat static sites &amp; GitHub Pages workflows</li>
+              <li>Accessible structure designed around clear reader journeys</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-tag">03 / Narrative</span>
+            <h3>Storytelling &amp; Creative Direction</h3>
+            <p>
+              Rooted in formal training in Creative Writing, crafting compelling narratives that help organizations and creators connect authentically with their audiences.
+            </p>
+            <ul class="service-list">
+              <li>Founder narratives, mission statements &amp; web copy</li>
+              <li>Nonprofit impact stories &amp; community-centered messaging</li>
+              <li>Long-form editorial framing &amp; creative concept development</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-tag">04 / Production</span>
+            <h3>Media Production</h3>
+            <p>
+              Translate written ideas into polished multimedia experiences through structured planning, scripting, and production workflows.
+            </p>
+            <ul class="service-list">
+              <li>Scriptwriting, storyboarding &amp; narrative pacing</li>
+              <li>Multimedia package design for web &amp; digital channels</li>
+              <li>Repeatable production pipelines for lean creative teams</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         WHO WE SERVE (THREE-COLUMN RESPONSIVE GRID)
+         Matches the three audiences defined in the consultancy bio.
+         ======================================================================= -->
+    <section class="audience-section" id="who-we-serve" aria-labelledby="audience-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Who We Help</p>
+          <h2 id="audience-heading">Built for Businesses, Nonprofits &amp; Creators</h2>
+          <p>
+            Whether you are scaling a company, advancing a community mission, or building an independent creative brand, clear storytelling and dependable digital tools make your work easier to trust and remember.
+          </p>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card">
+            <p class="audience-kicker">Businesses</p>
+            <h3>Sharper Positioning &amp; Credible Web Presence</h3>
+            <p>
+              Align your website, brand messaging, and digital content so prospective clients immediately understand what you offer and why your craft stands apart.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <p class="audience-kicker">Nonprofits</p>
+            <h3>Mission-Driven Storytelling That Mobilizes Support</h3>
+            <p>
+              Turn complex community impact into clear, human-centered stories, accessible web hubs, and sustainable communication workflows for donors and stakeholders.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <p class="audience-kicker">Creators</p>
+            <h3>Independent Platforms &amp; Narrative Direction</h3>
+            <p>
+              Move beyond algorithm dependency with owned websites, disciplined content systems, and cohesive multimedia storytelling built around your creative voice.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         ABOUT RONALD HERNANDEZ JR. AND CREATIVE WRITING FOUNDATION
+         ======================================================================= -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About the Founder</p>
+          <h2 id="about-heading">Creativity Anchored in Craft &amp; Discipline</h2>
+          <p>
+            Holding a Bachelor&rsquo;s degree in Creative Writing and serving as the Founder of Arkitekt Creations, Ronald Hernandez Jr. approaches digital consulting with the rigor of an editor and the imagination of a storyteller.
+          </p>
+          <p>
+            Great digital work starts with a strong story and a clean structure. By combining narrative craft, modern web development, and media production under one roof, Hernandez Consultancy helps clients communicate with clarity, originality, and lasting impact.
+          </p>
+        </div>
+
+        <aside class="about-card" aria-labelledby="about-highlights-heading">
+          <h3 id="about-highlights-heading">At a Glance</h3>
+          <dl class="about-meta">
+            <dt>Principal</dt>
+            <dd>Ronald Hernandez Jr.</dd>
+
+            <dt>Academic Foundation</dt>
+            <dd>Bachelor&rsquo;s Degree in Creative Writing</dd>
+
+            <dt>Leadership</dt>
+            <dd>Founder of Arkitekt Creations</dd>
+
+            <dt>Core Focus</dt>
+            <dd>Content Strategy &middot; Web Development &middot; Storytelling &middot; Media Production</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         EDITORIAL AND COMMERCIAL FIREWALL
+         Preserves transparent separation between consultancy and journalism.
+         ======================================================================= -->
+    <section class="firewall-section" id="firewall" aria-labelledby="firewall-heading">
+      <div class="container">
+        <div class="firewall-panel">
+          <div>
+            <p class="eyebrow">Transparency &amp; Ethics</p>
+            <h2 id="firewall-heading">Strict Editorial &amp; Commercial Firewall</h2>
+            <p>
+              Hernandez Consultancy operates under a strict structural separation from independent journalism published through Arkitekt Creations and Ark News. Commercial consulting work never influences editorial coverage, reporting, or newsroom independence.
+            </p>
+          </div>
+          <div class="firewall-links">
+            <a class="btn btn-light" href="https://arkitektcreations.blog" target="_blank" rel="noopener noreferrer">
+              Visit arkitektcreations.blog
+            </a>
+            <a class="btn btn-light-outline" href="https://arkitekt0.github.io/ArkNews/" target="_blank" rel="noopener noreferrer">
+              Visit Ark News
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CONSULTATION CONTACT SECTION
+         DEVELOPER ACTION REQUIRED BEFORE PUBLISHING:
+         Use Ctrl + H in Dreamweaver to replace consulting@example.com with
+         your dedicated consultancy email address.
+         ======================================================================= -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Work Together</p>
+          <h2 id="contact-heading">Start a Conversation</h2>
+          <p>
+            Ready to strengthen your digital presence through clearer storytelling, a clean new website, or a focused content and media strategy? Reach out with a brief overview of your goals, timeline, and organization.
+          </p>
+        </div>
+
+        <aside class="contact-card" aria-labelledby="contact-card-heading">
+          <h3 id="contact-card-heading">Direct Consultancy Inquiry</h3>
+          <dl class="contact-meta">
+            <dt>Email</dt>
+            <dd><a href="mailto:hernandezconsultancy@gmail.com">hernandezconsultancy@gmail.com</a></dd>
+
+            <dt>Services</dt>
+            <dd>Content Strategy &middot; Web Development &middot; Storytelling &middot; Media Production</dd>
+
+            <dt>Clients</dt>
+            <dd>Businesses &middot; Nonprofits &middot; Independent Creators</dd>
+          </dl>
+
+          <a class="btn btn-primary" href="mailto:hernandezconsultancy@gmail.com?subject=Consultation%20Inquiry%20for%20Hernandez%20Consultancy">
+            Email Hernandez Consultancy
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Hernandez Consultancy</p>
+          <p>
+            Creative consultant helping businesses, nonprofits, and creators strengthen their digital presence through content strategy, web development, storytelling, and media production.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="#top">Back to Top</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#who-we-serve">Who We Serve</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Independent Ventures</h3>
+          <ul>
+            <li><a href="https://arkitektcreations.blog" target="_blank" rel="noopener noreferrer">Arkitekt Creations Blog</a></li>
+            <li><a href="https://arkitekt0.github.io/ArkNews/" target="_blank" rel="noopener noreferrer">Ark News</a></li>
+            <li><a href="https://arkitekt0.github.io/mPaKtGaming/" target="_blank" rel="noopener noreferrer">mPaKt Gaming</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hernandez Consultancy &mdash; Ronald Hernandez Jr. All rights reserved.</p>
+        <p>Standards-compliant HTML5 &amp; CSS3 &middot; Ready for GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
